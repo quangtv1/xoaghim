@@ -1,0 +1,23 @@
+{
+  "ma": "vi-v5-mobile-dekthedev",
+  "ten": "PP-OCRv5 mobile tiếng Việt (dekthedev)",
+  "phien_ban": 1,
+  "giay_phep": "Apache-2.0",
+  "nguon": "https://huggingface.co/dekthedev/PP-OCRv5-mobile-rec-vi-synth-RK3588",
+  "doc": {
+    "file": "doc.onnx",
+    "co": 8068048,
+    "sha256": "7b024adc9b764447ed81704bf845c84ceb493bdf69b2f0053af2d29c184b84a3"
+  },
+  "tu_dien": {
+    "file": "tu_dien.txt",
+    "co": 2976,
+    "sha256": "0081e7f08724242c40ca7be750260c158c2431a120db5f7e1bdff8a5afaba76d"
+  },
+  "thong_so": {
+    "bgr": true,
+    "cao": 48,
+    "rong_toi_da": 1280,
+    "dau_cach_cuoi": true
+  }
+}
